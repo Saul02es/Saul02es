@@ -34,7 +34,7 @@ software architecture, automation, and AI-assisted development.
 
 ---
 
-## Featured Projects
+## Featured Work & Projects
 
 ### COLPICS — Event Media Platform
 
