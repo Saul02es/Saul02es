@@ -55,18 +55,24 @@ Cloudflare R2, Sentry.
 
 ### Payment Platform — Professional Experience
 
-A production payment platform developed for an Internet
-Service Provider.
+Contributed to the development and deployment of a
+production payment platform during my employment
+at an Internet Service Provider (ISP).
 
-- Integrated card payments, OXXO, STP and direct debit.
+- Integrated card payments, OXXO cash payments,
+  STP bank transfers, and direct debit.
 - Improved invoice retrieval time from approximately
   5 minutes to 30 seconds.
-- Worked on API integrations, AWS infrastructure,
-  deployment, monitoring and production support.
+- Worked on third-party API integrations, billing,
+  AWS infrastructure, and production support.
+- Participated in debugging, deployment, monitoring,
+  and continuous system improvements.
 
 **Stack:** Node.js, JavaScript, Stripe, REST APIs, AWS.
 
-**Status:** Professional project — private source code.
+**Ownership:** Proprietary company software developed
+as part of my professional responsibilities.
+Source code is not publicly available.
 
 ### BillIa — Financial Management System
 
