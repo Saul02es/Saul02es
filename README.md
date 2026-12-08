@@ -23,13 +23,13 @@ software architecture, automation, and AI-assisted development.
 | --- | --- |
 | Languages | TypeScript, JavaScript, Python, SQL |
 | Frontend | React, Next.js, Astro, Tailwind CSS |
-| Backend | Node.js, Express.js, REST APIs, JWT, Zod |
-| Databases | PostgreSQL, SQLite, DynamoDB |
-| Cloud & DevOps | AWS, Docker, GitHub Actions, Linux, Coolify |
-| Testing | Vitest, Supertest, Unit & Integration Testing |
+| Backend | Node.js, Express.js, REST APIs, JWT, Zod, Background Jobs, Rate Limiting |
+| Databases & Storage | PostgreSQL, SQLite, DynamoDB, Cloudflare R2 |
+| Cloud & DevOps | AWS, Docker, Git, GitHub Actions, CI/CD, Linux, Coolify |
+| Testing & Quality | Vitest, Supertest, Unit Testing, Integration Testing, Load Testing |
 | Observability | Sentry, CloudWatch, Structured Logging |
 | Payments | Stripe, OXXO Payments, STP, Direct Debit |
-| Architecture | Vertical Slice, Monorepos, Microservices |
+| Architecture | Vertical Slice Architecture, Monorepos, Microservices, ADRs |
 | AI Tooling | Claude Code, Codex, Agentic Workflows |
 
 ---
@@ -43,15 +43,17 @@ processing photos and messages during social events.
 
 - QR-based guest access and secure photo uploads.
 - Asynchronous image processing with background workers.
-- PostgreSQL, Cloudflare R2, Docker and automated CI/CD.
-- Production deployment, monitoring and backup workflows.
+- PostgreSQL, Cloudflare R2, Docker, and automated CI/CD.
+- Production deployment, monitoring, and backup workflows.
 - Reduced HTTP 429 responses from 64.8% to 0% in a
   load test simulating 150 guests behind a shared IP.
 
-**Stack:** Next.js, TypeScript, PostgreSQL, Docker, pg-boss,
-Cloudflare R2, Sentry.
+**Stack:** Next.js, TypeScript, PostgreSQL, Docker,
+pg-boss, Cloudflare R2, Sentry.
 
 **Status:** Deployed and used at a real event.
+
+---
 
 ### Payment Platform — Professional Experience
 
@@ -74,10 +76,18 @@ at an Internet Service Provider (ISP).
 as part of my professional responsibilities.
 Source code is not publicly available.
 
+---
+
 ### BillIa — Financial Management System
 
-A financial management project focused on accounting rules,
-credit management and reliable financial calculations.
+An independent financial management project focused
+on accounting rules, credit management, savings,
+and reliable financial calculations.
+
+- Financial domain modeling and business rules.
+- Testable financial calculations.
+- Modular architecture and technical documentation.
+- Migration planning from an existing spreadsheet-based system.
 
 **Stack:** TypeScript, Vitest, pnpm.
 
@@ -87,12 +97,13 @@ credit management and reliable financial calculations.
 
 ## Engineering Approach
 
-- Architecture and system design.
+- Software architecture and system design.
 - Specification-driven development.
 - Automated testing and continuous integration.
-- Security, reliability and observability.
-- Technical documentation and architectural decisions.
+- Security, reliability, and observability.
+- Technical documentation and architectural decision records.
 - AI-assisted development with human review and validation.
+- Continuous improvement and maintainable software.
 
 ---
 
@@ -101,7 +112,7 @@ credit management and reliable financial calculations.
 - Backend engineering and system design.
 - Cloud infrastructure and DevOps.
 - Financial technology and payment systems.
-- AI-powered automation.
+- AI-powered automation and developer tools.
 
 ---
 
@@ -115,8 +126,8 @@ B.Eng. in Internet Technologies — July 2025
 
 ## Let's Connect
 
-I'm open to remote Software Engineering, Full-Stack,
-Backend and Cloud-oriented opportunities.
+I'm open to remote opportunities in Software Engineering,
+Full-Stack Development, Backend Engineering, Cloud,
+and AI-assisted software development.
 
-- [LinkedIn](https://www.linkedin.com/in/saul-espiritu-176b64379/)
-- [GitHub](https://github.com/Saul02es)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/saul-espiritu-176b64379/)
